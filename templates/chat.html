@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>OODaiP聊天室</title>
+    <link rel="stylesheet" href="/static/css/styles.css">
+</head>
+<body class="chat-body">
+    <div class="chat-wrap">
+        <div class="main">
+            <div class="main-header">
+                <div class="header-title">太难了聊天室</div>
+                <button id="logout-btn" class="icon-btn header-logout">退出</button>
+            </div>
+            <div class="main-content">
+                <div class="members">
+                    <div class="members-header">在线成员（<span id="user-count">0</span>）</div>
+                    <div class="users" id="users"></div>
+                </div>
+                <div class="chat-area">
+                    <div class="messages" id="messages"></div>
+                    <div class="composer">
+                        <div class="toolbars">
+                            <div class="cmd-bar" id="cmd-bar"></div>
+                            <div class="emoji-bar" id="emoji-bar"></div>
+                        </div>
+                        <div class="composer-row">
+                            <input type="text" id="msg-input" class="composer-input" placeholder="随便聊点啥吧">
+                            <button id="send-btn" class="send-btn">发送</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script>var WS_URL="{{ ws_url }}";var NICKNAME="{{ nickname }}";</script>
+    <script src="/static/js/jquery-3.7.1.min.js"></script>
+    <script src="/static/js/chat.js"></script>
+</body>
+</html>

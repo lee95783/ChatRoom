@@ -1,0 +1,12 @@
+{
+  "servers": [
+    "ws://127.0.0.1:5000/ws/chat",
+    "ws://localhost:5000/ws/chat"
+  ],
+  "ai": {
+    "api_url": "https://api.siliconflow.cn/v1/",
+    "model": "Qwen/Qwen2.5-7B-Instruct",
+    "api_key": "sk-ihrezwlayfogwpzjqdbwhscelhzpwbakvvsthyumgehmwecg"
+  },
+  "public_http": "http://iebjg6nw52jn.ngrok.xiaomiqiu123.top"
+}

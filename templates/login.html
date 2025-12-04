@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>OODaiP聊天室 登录</title>
+    <link rel="stylesheet" href="/static/css/styles.css">
+</head>
+<body class="login-body">
+    <div class="login-card">
+        <h1 class="login-title"><svg class="logo" viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><path fill="#20a0ff" d="M4 3h16c.6 0 1 .4 1 1v11c0 .6-.4 1-1 1H9l-4 4v-4H4c-.6 0-1-.4-1-1V4c0-.6.4-1 1-1z"/></svg>OODaiP聊天室</h1>
+        {% if err %}
+        <div class="error-tip">{{ err }}</div>
+        {% endif %}
+        <form method="post" action="/login" class="login-form">
+            <input type="text" name="nickname" placeholder="请输入昵称" class="input" required>
+            <input type="password" name="password" placeholder="请输入密码（默认：123456）" class="input" required>
+            <select name="server" class="select" required>
+                <option value="">选择服务器地址</option>
+                {% for s in servers %}
+                <option value="{{ s.url }}">{{ s.name }}</option>
+                {% endfor %}
+            </select>
+            <button type="submit" class="btn">登录</button>
+        </form>
+        
+    </div>
+    <script src="/static/js/jquery-3.7.1.min.js"></script>
+</body>
+</html>
